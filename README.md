@@ -23,7 +23,7 @@ MC does more than define how devices exchange data. It also addresses how device
 | Contribution Guidelines | CONTRIBUTING |
 | Governance Rules | GOVERNANCE |
 | Corporate Contribution Confirmation | CORPORATE-CONTRIBUTION-CONFIRMATION |
-| Additional Documentation and Specifications | See the relevant documents in the `governace` directory |
+| Additional Documentation and Specifications | See the relevant documents in the `governance` directory |
 
 > This project is under open development. Protocol specifications, reference implementations, and test results are documented separately. Design goals that have not yet been validated should not be interpreted as demonstrated engineering capabilities.
 
@@ -594,5 +594,5 @@ We take responsibility for our technical judgments. We discuss and correct disco
 **Full Name:** Menchius Communication Protocol  
 **Status:** v0.1 Draft / Open Development  
 **Last Updated:** 2026-12-01  
-**License:** See `governace/LICENSE`  
+**License:** See `governance/LICENSE_v0.1_draft001.md`  
 **Repository:** MC Protocol on GitHub
